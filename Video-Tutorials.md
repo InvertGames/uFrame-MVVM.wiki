@@ -1,0 +1,21 @@
+## Video Tutorials
+[Overview](https://www.youtube.com/watch?v=KiTe5nyNXfQ)
+[Scene Managers](https://www.youtube.com/watch?v=5jcM4isMZmc)
+[Subsystems](https://www.youtube.com/watch?v=L9JIVFR-AFc)
+[View Models](https://www.youtube.com/watch?v=ZoO_B517QMc)
+[Computed Properties](https://www.youtube.com/watch?v=09gPdNbidDs)
+[Controllers](https://www.youtube.com/watch?v=4Xs_u5lJiyg)
+[Views](https://www.youtube.com/watch?v=P4BX0SI9wBk)
+[Bindings](https://www.youtube.com/watch?v=pwZkQ0KDJHc)
+[Scene Properties](https://www.youtube.com/watch?v=shlvL6Fhq8o)
+[Reactive State Machines](https://www.youtube.com/watch?v=mVGyW0BKSTM)
+[Inheritance](https://www.youtube.com/watch?v=gDtFChc5SQs)
+[Targeting System - Advanced](https://www.youtube.com/watch?v=PDs3PMl_Zdw)
+
+## Running Guy Game Series
+[Starting Assets Download](http://invertgamestudios.com/docs/default-source/default-document-library/runningguytut.zip?sfvrsn=2)
+[Part 1](https://www.youtube.com/watch?v=VyLq1-wpXxw)
+[Part 2](https://www.youtube.com/watch?v=4BuA9OYuiYY)
+[Part 3](https://www.youtube.com/watch?v=r3eEHBN5LC4)
+[Part 4](https://www.youtube.com/watch?v=9lNHwyMS3ik)
+[Part 5](https://www.youtube.com/watch?v=cZoYCOra2cI)
