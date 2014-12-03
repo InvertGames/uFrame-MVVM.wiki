@@ -3,9 +3,9 @@
 
 ## Topic Tutorials
 [uFrame 1.5 Overview](https://www.youtube.com/watch?v=KiTe5nyNXfQ)
-
+<sub>A brief overview of new features in 1.5</sub>
 [Scene Managers](https://www.youtube.com/watch?v=5jcM4isMZmc)
-
+<sub>Brief introduction to Scene Managers</sub>
 [Subsystems](https://www.youtube.com/watch?v=L9JIVFR-AFc)
 
 [View Models](https://www.youtube.com/watch?v=ZoO_B517QMc)
