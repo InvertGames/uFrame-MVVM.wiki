@@ -11,7 +11,7 @@ Topics covered:
 2. How to configure my scene properly?  
 3. How to define scene transitions?  
 </sup>  
-[Subsystems](https://www.youtube.com/watch?v=L9JIVFR-AFc)
+[Subsystems](https://www.youtube.com/watch?v=L9JIVFR-AFc)  
 <sup>
 Topics covered:  
 1. What is subsystem?  
