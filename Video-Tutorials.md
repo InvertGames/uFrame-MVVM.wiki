@@ -16,8 +16,8 @@ Topics covered:
 Topics covered:  
 1. What is subsystem?  
 2. How to define game structure using subsystems and scene managers?    
-4. How to define globally registered ViewModels?  
-5. How to swap implementations for different scenes?  
+3. How to define globally registered ViewModels?  
+4. How to swap implementations for different scenes?  
 </sup>  
 [View Models](https://www.youtube.com/watch?v=ZoO_B517QMc)
 
