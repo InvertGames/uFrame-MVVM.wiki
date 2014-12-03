@@ -6,13 +6,19 @@
 <sup>A brief overview of new features in 1.5</sup>  
 [Scene Managers](https://www.youtube.com/watch?v=5jcM4isMZmc)  
 <sup>
-Brief introduction to Scene Managers:  
+Topics covered:  
 1. What is scene manager?  
 2. How to configure my scene properly?  
 3. How to define scene transitions?  
 </sup>  
 [Subsystems](https://www.youtube.com/watch?v=L9JIVFR-AFc)
-
+<sup>
+Topics covered:  
+1. What is subsystem?  
+2. How to define game structure using subsystems and scene managers?    
+4. How to define globally registered ViewModels?  
+5. How to swap implementations for different scenes?  
+</sup>  
 [View Models](https://www.youtube.com/watch?v=ZoO_B517QMc)
 
 [Computed Properties](https://www.youtube.com/watch?v=09gPdNbidDs)
