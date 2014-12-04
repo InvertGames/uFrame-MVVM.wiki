@@ -76,7 +76,7 @@ Topics covered:
 <sup>
 Topics covered:  
 1. How to specify inheritance for the ViewModels and Controllers?  
-1. How to specify inheritance for the Views and ViewComponents?  
+2. How to specify inheritance for the Views and ViewComponents?  
 </sup>  
 [Targeting System - Advanced](https://www.youtube.com/watch?v=PDs3PMl_Zdw)  
 <sup>
