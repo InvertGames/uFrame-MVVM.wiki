@@ -11,6 +11,9 @@ Learning materials about architectural patterns like MVVM and MVC
 
 
 ### UniRX
-[UniRX on github](https://github.com/neuecc/UniRx)
+* [UniRX on github](https://github.com/neuecc/UniRx)
+* [Introduction to RX](http://www.amazon.com/Introduction-Rx-Lee-Campbell-ebook/dp/B008GM3YPM)
 
-[Introduction to RX](http://www.amazon.com/Introduction-Rx-Lee-Campbell-ebook/dp/B008GM3YPM)
+### Plugins
+[CustomTypes](https://gist.github.com/micahosborne/bd8134b399c50f5714ce)
+Insert this gist into: uFrameComplete/uFrame/uFramePlugins/Editor
