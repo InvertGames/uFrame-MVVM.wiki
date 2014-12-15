@@ -16,4 +16,4 @@ Learning materials about architectural patterns like MVVM and MVC
 
 ### Plugins
 [CustomTypes](https://gist.github.com/micahosborne/bd8134b399c50f5714ce)
-Insert this gist into: uFrameComplete/uFrame/uFramePlugins/Editor
+Insert this gist into: a /Editor folder
