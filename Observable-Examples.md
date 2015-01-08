@@ -2,6 +2,8 @@
 
 Inspired by http://rxwiki.wikidot.com/101samples
 
+Please feel free to add more!
+
 ***
 
 Simple RX Time. Should be self explanatory.
@@ -65,5 +67,29 @@ poorButton.AsClickObservable()
 	{
 		USE LIKE SIMPLE OBSERVABLE
 	});
+
+</code></pre>
+
+
+
+
+***
+
+Flash sprites on and off rapidly.
+<pre><code>
+	var sprites = GetComponentsInChildren<SpriteRenderer>().ToList ();
+
+	if(value){
+		Observable.Interval(TimeSpan.FromMilliseconds(100))
+				.Subscribe(l => 
+				{
+					if (Character.isInvulnerable)
+						sprites.ForEach(s => s.enabled = 1 % 2 == 0);
+				}).DisposeWhenChanged(Character._isInvulnerableProperty);
+		}
+		else
+		{
+			sprites.ForEach(s => s.enabled = true);
+		}
 
 </code></pre>
