@@ -1,6 +1,6 @@
 ### Snippets, references, samples of UniRX Observables usage in uFrame.
 
-
+Inspired by http://rxwiki.wikidot.com/101samples
 
 ***
 
