@@ -7,6 +7,14 @@ Please add more.
 
 ***
 
+**almost anything**
+
+* Is the view initialized?  Check the initialize tickbox on the view inspector. 
+* Is it a single element? Does the element have an instance? If not add an instance on the LevelSubSystem instances node. Then ensure the view inspector is set to use that via 'Force Resolve' option.
+
+
+***
+
 **The bindings on my view don't seem to be working?  
 I alter them and the 'changed' methods don't seem to be called...**
 
