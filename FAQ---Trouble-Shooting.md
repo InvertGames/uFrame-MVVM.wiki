@@ -10,7 +10,7 @@ Please add more.
 **almost anything**
 
 * Is the view initialized?  Check the initialize tickbox on the view inspector. 
-* Is it a single element? Does the element have an instance? If not add an instance on the LevelSubSystem instances node. Then ensure the view inspector is set to use that via 'Force Resolve' option.
+* Is it a single element? Does the element have an instance? If not add an instance on the SubSystem instances node. Then ensure the view inspector is set to use that via 'Force Resolve' option.
 
 
 ***
