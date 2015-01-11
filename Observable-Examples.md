@@ -93,3 +93,11 @@ Flash sprites on and off rapidly.
 		}
 
 </code></pre>
+
+***
+
+Bind to state machines last state
+<pre><code>
+{StateMachineProperty}Property.Subscribe(_=>{  {StateMachineProperty}Property.LastState });
+</code></pre>
+
