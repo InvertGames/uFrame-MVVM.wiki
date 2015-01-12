@@ -31,7 +31,7 @@ public override void Bind ()
  base.Bind(); // Essential!
 }
 </code></pre>
-If yes, ensure that the base.Bind(); is present
+If yes, ensure that the base.Bind(); is present. The same is true for most other overridden Unity methods, like Start, Update, etc. If you override them on your views, make sure to do the base calls, otherwise parts of uFrame will not be able to function properly.
 
 
 
