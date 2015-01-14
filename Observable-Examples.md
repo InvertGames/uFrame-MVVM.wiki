@@ -101,3 +101,18 @@ Bind to state machines last state
 {StateMachineProperty}Property.Subscribe(_=>{  {StateMachineProperty}Property.LastState });
 </code></pre>
 
+
+***
+
+Bind to various trigger and collision events. Filter by the type of view specified.
+
+Triggers.
+<pre><code>
+this.BindViewTriggerWith<PlayerViewBase>(CollisionEventType.Enter, (_ )=> ExecutePlayerEntered() );
+</code></pre>
+
+Collision events. Requires at least one non-kinematic rigidbody.
+http://docs.unity3d.com/ScriptReference/Collider.OnCollisionEnter.html
+<pre><code>
+this.BindViewCollisionWith<PlayerViewBase>(CollisionEventType.Enter, (_ )=> ExecutePlayerEntered() );
+</code></pre>
