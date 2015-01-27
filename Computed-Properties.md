@@ -1,4 +1,4 @@
-[Computed Properties](https://www.youtube.com/watch?v=shlvL6Fhq8o)
+#Computed Properties
 
 These are defined/expressed  using standalone nodes, usually expressing dependency on regular properties by dragging output connectors on regular properties to the computer property. For example, you could have a FullName computed property that is based on a FirstName and LastName property defined on your element. 
 
