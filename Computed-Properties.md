@@ -10,11 +10,13 @@ After generating code, you can override methods on the ViewModel. These override
 
 You can remove the base invocation and return your own method for computing the property. 
 
-
+![](http://i.imgur.com/i45BGku.png)
 
 The corresponding View can then be used to view the computer property in real time. Whenever a dependent property is updated, the computed property gets a notification and is recalculated using the new method defined in the ViewModel.
 
+![](http://i.imgur.com/NcgF9Lu.png)
 
+![](http://i.imgur.com/D0aYCtA.png)
 
 **ADVANCED TECHNIQUE**
 uFrame allows computed properties to be made dependent on the child element property of an element. Here we have a link the the employee card. 
