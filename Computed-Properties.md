@@ -6,7 +6,7 @@ These are defined/expressed  using standalone nodes, usually expressing dependen
 
 After generating code, you can override methods on the ViewModel. These override methods follow the naming convention of ComputePropertyName(). Here for example, we're using "ComputeFullName"
 
-![](http://i.imgur.com/ylTFC6k.png)
+![](http://i.imgur.com/eocw4Pg.png)
 
 You can remove the base invocation and return your own method for computing the property. 
 
