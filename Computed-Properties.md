@@ -2,7 +2,7 @@
 
 These are defined/expressed  using standalone nodes, usually expressing dependency on regular properties by dragging output connectors on regular properties to the computer property. For example, you could have a FullName computed property that is based on a FirstName and LastName property defined on your element. 
 
-
+![](https://www.evernote.com/shard/s34/res/26a0656c-90da-478b-89ea-3b737da4a3e2.png)
 
 After generating code, you can override methods on the ViewModel. These override methods follow the naming convention of ComputePropertyName(). Here for example, we're using "ComputeFullName"
 
