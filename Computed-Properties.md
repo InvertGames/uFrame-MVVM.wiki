@@ -21,9 +21,9 @@ The corresponding View can then be used to view the computer property in real ti
 **ADVANCED TECHNIQUE**
 uFrame allows computed properties to be made dependent on the child element property of an element. Here we have a link the the employee card. 
 
+![](http://i.imgur.com/Pd7UUwm.png)
 
-
-Drag the connector of the parent element's property that is referencing the child element over to the computer property; this will add a "+" button. If you click it, the editor will allow you to choose from  all the properties of the card to use in your computed property. In this case, we only have the ID.
+Drag the connector from the parent element's property that is going to reference the child element over to the computer property; this will add a "+" button. If you click it, the editor will allow you to choose from  all the properties of the card to use in your computed property. In this example the parent element has a property called "Card" that's connected to the child card element. We want to add the card's ID property.
 
 
 
