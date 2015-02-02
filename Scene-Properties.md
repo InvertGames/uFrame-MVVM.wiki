@@ -1,3 +1,5 @@
+#Scene Properties
+
 Sometimes when designing your logic, you want to rely on values that come from a view, like position, rotation, or distance to something. Scene properties act almost like regular properties, except that its value is set in the view.
 
 ![](http://i.imgur.com/CwP86Nb.png)
