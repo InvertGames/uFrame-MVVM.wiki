@@ -37,7 +37,7 @@ If yes, ensure that the base.Bind(); is present. The same is true for most other
 ***
 
 **My controller is not initializing values correctly**
-* If you have that Initialize ViewModel option checked on a view in the inspector, that view will be handling the viewmodel's initialization, *NOT* the controller's initialize override.
+* If you have the *Initialize ViewModel* option checked on a view in the inspector, that view will be handling the ViewModel's initialization instead of the controller's initialize override.
 
 
 ***
