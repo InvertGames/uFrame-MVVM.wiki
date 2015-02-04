@@ -34,10 +34,16 @@ public override void Bind ()
 If yes, ensure that the base.Bind(); is present. The same is true for most other overridden Unity methods, like Start, Update, etc. If you override them on your views, make sure to do the base calls, otherwise parts of uFrame will not be able to function properly.
 
 
+***
+
 **My controller is not initializing values correctly**
 * If you have that Initialize ViewModel option checked on a view in the inspector, that view will be handling the viewmodel's initialization, *NOT* the controller's initialize override.
 
+
+***
+
 **Cannot find prefabs to add to a collection**
+
     Exception: Could not find view prefab  `Course`
 
 * Make sure your prefab is in a folder named "Resources".
