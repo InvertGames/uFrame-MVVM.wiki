@@ -48,4 +48,16 @@ If yes, ensure that the base.Bind(); is present. The same is true for most other
 
 * Make sure your prefab is in a folder named "Resources".
 
+
 ***
+
+**Can't create ViewModels from a different controller**
+
+Getting one or both of the following errors?
+
+    Expression denotes a `type', where a `variable', `value' or `method group' was expected
+    The type `CourseSettingsViewModel' does not contain a constructor that takes `1' arguments
+
+You can fix this by injecting the controller you'd like to use:
+
+    [Inject] public MyController MyController { get; set; }
