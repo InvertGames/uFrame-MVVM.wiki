@@ -116,3 +116,40 @@ http://docs.unity3d.com/ScriptReference/Collider.OnCollisionEnter.html
 <pre><code>
 this.BindViewCollisionWith<PlayerViewBase>(CollisionEventType.Enter, (_ )=> ExecutePlayerEntered() );
 </code></pre>
+
+
+
+***
+
+Bind to various trigger and collision events, and subscribe to changes on the ViewModel of the object that entered your trigger.
+
+On the view attached to your game object with the trigger:
+
+<pre><code>
+this.BindViewTriggerWith<ThingyView>(CollisionEventType.Enter, _thingyView => ExecuteSubscribeToViewModel(_thingyView.ViewModelObject as ThingyViewModel));
+
+this.BindViewTriggerWith<ThingyBarView>(CollisionEventType.Exit, _thingyView => ExecuteUnsubscribeFromThingy(_thingyView.ViewModelObject as ThingyViewModel));
+</code></pre>
+
+
+In your element's controller:
+
+<pre><code>
+public override void SubscribeToViewModel (ThisViewModel this, ThingyViewModel arg)
+{
+    base.SubscribeToThingy (this, arg);
+		
+    this.Thingy = arg;
+    this.Thingy.StateProperty
+    .Where(s => s == ThingyState.Dead)
+    .Subscribe( _ => ExecuteCommand(this.Idle))
+    .DisposeWhenChanged(this.ThingyProperty);
+}
+	
+public override void UnsubscribeFromMonkeyBar (MonkeyBarsExtremityViewModel monkeyBarsExtremity, MonkeyBarViewModel arg)
+{
+    base.UnsubscribeFromMonkeyBar (monkeyBarsExtremity, arg);
+		
+    monkeyBarsExtremity.MonkeyBar = null;
+}
+</code></pre>
