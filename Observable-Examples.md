@@ -146,10 +146,10 @@ public override void SubscribeToViewModel (ThisViewModel this, ThingyViewModel a
     .DisposeWhenChanged(this.ThingyProperty);
 }
 	
-public override void UnsubscribeFromMonkeyBar (MonkeyBarsExtremityViewModel monkeyBarsExtremity, MonkeyBarViewModel arg)
+public override void UnsubscribeFromViewModel (ThisViewModel this, ThingyViewModel arg)
 {
-    base.UnsubscribeFromMonkeyBar (monkeyBarsExtremity, arg);
+    base.UnsubscribeFromViewModel (this, arg);
 		
-    monkeyBarsExtremity.MonkeyBar = null;
+    this.Thingy = null;
 }
 </code></pre>
