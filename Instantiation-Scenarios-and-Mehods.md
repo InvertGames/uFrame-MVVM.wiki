@@ -19,7 +19,7 @@ This is a slightly more complicated approach as you are creating the view model,
 
 Generally for this approach the SceneManager provides and entry point for adding things to the scene, you are free to add as much complexity as you wish here, i.e having custom objects in the scene which should house certain instances, or doing different view creations for different configurations of view models etc.
 
-The most common route is to add the setup logic within the SceneManager classes `OnLoaded` method, as this indicates the scene and all dependencies are bound and loaded, so you can then start adding things to the scene as needed.
+The most common route is to add the setup logic within the SceneManager classes `OnLoaded` method, as this indicates the scene and all dependencies are bound and loaded, so you can then start adding things to the scene as needed. Most of the time you can just use the controller to create your viewmodel, such as `var viewModel = MyViewModelController.CreateMyViewModel()` then you can work out how to create your view.
 
 #### When using prefab views
 When using prefab views uFrame will try to locate a prefab for you, so assuming your viewmodel was called PlayerViewModel and you were to make the view via `InstantiateView(myViewModel)` uFrame would try to find a prefab called "Player" in the resources folder. You can enforce a type of view by doing the following:
