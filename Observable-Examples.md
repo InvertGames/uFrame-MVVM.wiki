@@ -101,6 +101,23 @@ Bind to state machines last state
 {StateMachineProperty}Property.Subscribe(_=>{  {StateMachineProperty}Property.LastState });
 </code></pre>
 
+***
+
+Setting up a subscription for when a state changes 
+```
+// Do something on state changes
+myViewModel.myStateMachine.StateMachine
+    .Subscribe(newState => {
+       // Do something now that state has changed
+    });
+
+// Listen for a single state change then stop listening
+myViewModel.myStateMachine.StateMachine
+    .Single()
+    .Subscribe(newState => {
+       // Do something once
+    });
+```
 
 ***
 
