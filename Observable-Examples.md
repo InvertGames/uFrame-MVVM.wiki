@@ -5,39 +5,31 @@ Inspired by http://rxwiki.wikidot.com/101samples
 Please feel free to add more!
 
 ***
+## General
+### Simple RX Time. Should be self explanatory.
 
-Simple RX Time. Should be self explanatory.
-
-<pre><code>
+```csharp
 this.UpdateAsObservable().Subscribe(_=>{ Debug.Log("THIS IS CALLED EVERY FRAME") });
-</code></pre>
+```
 
-<pre><code>
+```csharp
 this.UpdateAsObservable().Where(_=>Input.GetMouseButtonDown(0)).Subscribe(_=>{ Debug.Log("THIS IS CALLED when the mouse button is down") });
-</code></pre>
+```
 
-<pre><code>
+```csharp
 this.UpdateAsObservable().Where(_=>Input.GetMouseButtonDown(0)).Throttle(TimeSpan.FromSeconds(1)).Subscribe(_=>{ Debug.Log("This is only called once person second. This keeps many clicks from firing this to quickly") });
-</code></pre>
+```
 
-***
-
-
-
-Once per second, execute command to damage player
-<pre><code>
+### Once per second, execute command to damage player
+```csharp
 Observable.Interval(TimeSpan.FromMilliseconds(1000))
 	.Subscribe(_ => {
 			ExecutedamagePerSecondTick(); 
 	}).DisposeWhenChanged(Player.healthStateProperty);
+```
 
-</code></pre>
-
-
-***
-
-Time based functionality without co-routines in controller to trigger waves.
-<pre><code>
+### Time based functionality without co-routines in controller to trigger waves.
+```csharp
 if (state is Wave)
 {
 	// Wait for the alloted amount of time
@@ -48,14 +40,12 @@ if (state is Wave)
 		SpawnEnemy();
 	});
 }
-</code></pre>
-
+```
 
 ***
-
-uGUI events as observables.  A button as an event stream in your view. 
-<pre><code>
-
+## GUI (Non Specific)
+### uGUI events as observables.  A button as an event stream in your view. 
+```csharp
 Button poorButton;  // Our button.
  
 poorButton.AsClickObservable()
@@ -67,16 +57,10 @@ poorButton.AsClickObservable()
 	{
 		USE LIKE SIMPLE OBSERVABLE
 	});
+```
 
-</code></pre>
-
-
-
-
-***
-
-Flash sprites on and off rapidly.
-<pre><code>
+### Flash sprites on and off rapidly.
+```csharp
 	var sprites = GetComponentsInChildren<SpriteRenderer>().ToList ();
 
 	if(value){
@@ -92,19 +76,17 @@ Flash sprites on and off rapidly.
 			sprites.ForEach(s => s.enabled = true);
 		}
 
-</code></pre>
-
-***
-
-Bind to state machines last state
-<pre><code>
-{StateMachineProperty}Property.Subscribe(_=>{  {StateMachineProperty}Property.LastState });
-</code></pre>
-
-***
-
-Setting up a subscription for when a state changes 
 ```
+
+***
+## State Machines
+### Bind to state machines last state
+```csharp
+{StateMachineProperty}Property.Subscribe(_=>{  {StateMachineProperty}Property.LastState });
+```
+
+### Setting up a subscription for when a state changes 
+```csharp
 // Do something on state changes
 myViewModel.myStateMachine.StateMachine
     .Subscribe(newState => {
@@ -120,38 +102,36 @@ myViewModel.myStateMachine.StateMachine
 ```
 
 ***
+## Triggers (Collision, Physics etc)
 
-Bind to various trigger and collision events. Filter by the type of view specified.
+### Bind to various trigger and collision events. 
+Filter by the type of view specified.
 
 Triggers.
-<pre><code>
+```csharp
 this.BindViewTriggerWith<PlayerViewBase>(CollisionEventType.Enter, (_ )=> ExecutePlayerEntered() );
-</code></pre>
+```
 
 Collision events. Requires at least one non-kinematic rigidbody.
 http://docs.unity3d.com/ScriptReference/Collider.OnCollisionEnter.html
-<pre><code>
+
+```csharp
 this.BindViewCollisionWith<PlayerViewBase>(CollisionEventType.Enter, (_ )=> ExecutePlayerEntered() );
-</code></pre>
-
-
-
-***
+```
 
 Bind to various trigger and collision events, and subscribe to changes on the ViewModel of the object that entered your trigger.
 
 On the view attached to your game object with the trigger:
 
-<pre><code>
+```csharp
 this.BindViewTriggerWith<ThingyView>(CollisionEventType.Enter, _thingyView => ExecuteSubscribeToViewModel(_thingyView.ViewModelObject as ThingyViewModel));
 
 this.BindViewTriggerWith<ThingyBarView>(CollisionEventType.Exit, _thingyView => ExecuteUnsubscribeFromThingy(_thingyView.ViewModelObject as ThingyViewModel));
-</code></pre>
-
+```
 
 In your element's controller:
 
-<pre><code>
+```csharp
 public override void SubscribeToViewModel (ThisViewModel this, ThingyViewModel arg)
 {
     base.SubscribeToThingy (this, arg);
@@ -169,4 +149,4 @@ public override void UnsubscribeFromViewModel (ThisViewModel this, ThingyViewMod
 		
     this.Thingy = null;
 }
-</code></pre>
+```
