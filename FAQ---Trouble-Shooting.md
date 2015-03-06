@@ -61,3 +61,8 @@ Getting one or both of the following errors?
 You can fix this by injecting the controller you'd like to use:
 
     [Inject] public MyController MyController { get; set; }
+
+***
+**Problems with External Sub-Systems**
+
+Not recommend to use External Sub-Systems at the moment (currently uFrame 1.5). This may change with later release.
