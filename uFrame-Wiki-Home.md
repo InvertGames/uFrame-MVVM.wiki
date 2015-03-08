@@ -16,8 +16,8 @@ The following pages should help you get familiar with the core concepts of uFram
 * uFrame 106 - [Instantiating Objects and Collections](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
 
 # Advanced Features
-* uFrame 201 - Computed Properties
-* uFrame 202 - Scene Properties
+* uFrame 201 - [Computed Properties](https://github.com/InvertGames/uFrame/wiki/Computed-Properties)
+* uFrame 202 - [Scene Properties](https://github.com/InvertGames/uFrame/wiki/Scene-Properties)
 * uFrame 203 - Inheritance
 * uFrame 204 - Reactive State Machines
 
