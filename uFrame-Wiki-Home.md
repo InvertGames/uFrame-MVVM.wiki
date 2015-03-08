@@ -4,7 +4,7 @@ Welcome to the uFrame wiki! Feel free to edit these pages and add things you thi
 You can use either the official release on the asset store, [or download the most up-to-date version here](https://github.com/InvertGames/uFrame) and replace the uFrameComplete/uFrame folder that's in your current project.
 
 # Documentation
-The latest documentation [can be found here](http://invertgamestudios.com/uFrameAPI/Default/webframe.html#uFrame%201.5%20Overview%20Video.html), however as the 1.6 release draws we'll be seeing things fleshed out quite a bit more.
+The latest documentation [can be found here](http://invertgamestudios.com/uFrameAPI/Default/webframe.html#uFrame%201.5%20Overview%20Video.html), however as the 1.6 release draws near we'll be seeing quite a bit more content in the near future.
 
 # The Basics
 The following pages should help you get familiar with the core concepts of uFrame and setting up your first project.
