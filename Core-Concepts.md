@@ -7,6 +7,6 @@ With traditional development in Unity, even a small project can sometimes become
 * Controller - Handles game/business logic for your commands, like AddHealth(), RemoveCoins(), AddXP(), etc.
 * View - The visual/auditory representation of your game object. Binds to the ViewModel for visual/auditory representation in your game
 
-The **ViewModel** and **Controller** live "behind the scenes". They contain pure logic that doesn't necessarily know what's happening in your scene. The **View** will be attached to your game objects in Unity and are essentially the link between the game world and your data. This is an important concept when using uFrame: **ViewModels** and **Controllers** are pure logic, and your **Views** link them to your Unity game.
+The **ViewModel** and **Controller** live "behind the scenes". They contain pure logic and don't necessarily know what's happening in your scene. The **View** gets attached to your game objects in Unity and are essentially the link between the game world and your data. This is an important concept when using uFrame: **ViewModels** and **Controllers** are pure logic, and your **Views** link them to your Unity game:
 
 ![](http://i.imgur.com/6yd1htL.png)
