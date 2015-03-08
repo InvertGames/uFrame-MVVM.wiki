@@ -13,7 +13,7 @@ The following pages should help you get familiar with the core concepts of uFram
 * uFrame 103 - Scene Managers
 * uFrame 104 - Subsystems
 * uFrame 105 - Bindings
-* uFrame 106 - Instantiating Objects and Collections
+* uFrame 106 - [Instantiating Objects and Collections](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
 
 # Advanced Features
 * uFrame 201 - Computed Properties
