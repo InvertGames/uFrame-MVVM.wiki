@@ -1,5 +1,5 @@
 # Getting Started
-With traditional development in Unity, even a small project can sometimes become difficult to keep organized, where even a small change in game logic can break your UI, requiring major time-consuming work. And while the asset store gives us a fantastic supply of helpful tools and assets at our disposal, they're often mixed-concern components that can be a nightmare to use with each other. uFrame helps keep your game logic organized as your project grows in size by separating different types of logic into different categories. For example, let's say we have a "Player" element in our game. In uFrame that player might look something like this:
+With traditional development in Unity, even a small project can sometimes become difficult to keep organized. And while the asset store gives us a fantastic supply of helpful tools and assets at our disposal, they're often mixed-concern components that can be a nightmare to use with each other. uFrame helps keep your game logic organized as your project grows in size by separating different types of logic into different categories. For example, let's say we have a "Player" element in our game. In uFrame that player might look something like this:
 
 ![](http://i.imgur.com/STK0vPd.png)
 
