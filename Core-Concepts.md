@@ -29,13 +29,13 @@ The **ViewModel** and **Controller** live "behind the scenes". They contain pure
 
 # Okay, I guess that makes sense, but...
 1. How do I execute commands?
-* From within a view or controller, this.ExecuteCommand(vm.command[, arg]);
-* If within a view and executing a command on your own viewmodel, simply:
+    From within a view or controller, this.ExecuteCommand(vm.command[, arg]);
+    If within a view and executing a command on your own viewmodel, simply:
     this.Execute{CommandName}([arg]); // like this.ExecutePlay(); or just ExecuteJump();
 
 2. How do I access a view from a controller, to change sprites or meshes for example?
-* You DON’T! Controllers and Views should not know about each other. They interact loosely through the ViewModel layer, which keeps things clean and less prone to breaking each other.
+    You DON’T! Controllers and Views should not know about each other. They interact loosely through the ViewModel layer, which keeps things clean and less prone to breaking each other.
 
 3. How do I get a view from just a viewmodel?
-* You don’t, because you’d be breaking the pattern; rethink your design.
-* A viewmodel doesn’t directly care about views at all, and is only concerned with its own data, so it doesn’t know if there are any views binding to it. The ViewModel can be thought of as existing outside of any game engine, in a virtual theoretical world, where it is a single object with its own set of properties and actions (commands). Further, when performing actions (commands), it allows its Controller to dictate the necessary logic that needs to happen to itself and the world around it.
+    You don’t, because you’d be breaking the pattern; rethink your design.
+    A viewmodel doesn’t directly care about views at all, and is only concerned with its own data, so it doesn’t know if there are any views binding to it. The ViewModel can be thought of as existing outside of any game engine, in a virtual theoretical world, where it is a single object with its own set of properties and actions (commands). Further, when performing actions (commands), it allows its Controller to dictate the necessary logic that needs to happen to itself and the world around it.
