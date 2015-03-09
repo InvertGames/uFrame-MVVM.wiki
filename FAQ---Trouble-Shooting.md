@@ -66,3 +66,11 @@ You can fix this by injecting the controller you'd like to use:
 **Problems with External Sub-Systems/Graphs**
 
 Not recommend to use External Sub-Systems at the moment (currently uFrame 1.5). This may change with later release.
+
+***
+**Can't compile from uFrame editor**
+
+Error such as:
+Invert.uFrame.Code.Bindings.ViewCollectionBindingGenerator.CreateMembers
+
+Try adding a dummy View to any Element to force the Designer to refresh itself.
