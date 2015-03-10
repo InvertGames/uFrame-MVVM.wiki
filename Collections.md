@@ -3,6 +3,7 @@ Remember that [one of the core concepts](https://github.com/InvertGames/uFrame/w
 
 ![](http://i.imgur.com/0MShghM.png)
 
+# Creating Your ViewModel
 Keeping that in mind, the first thing we'd then normally want to take care of is creating and adding our ViewModel to our collection. The logic for this will usually go in our Controller. For example, let's say we have an EnemyManager with a collection of Enemies and a CreateEnemy() command.
 
 IMAGE OF GRAPH
@@ -17,6 +18,7 @@ We can call CreateEnemy() any time we want to add an enemy to the collection, an
         enemyManager.Enemies.Add(enemy); //add the ViewModel to our collection
     }
 
+# Instantiating Your View
 We then later represent that change in our game by instantiating a game object with a View that points to the correct ViewModel. In your EnemyManagerView you can add a special binding called CreateEnemyView where you'll instantiate your EnemyView.
 
 IMAGE OF GRAPH WITH BINDING
@@ -30,7 +32,7 @@ IMAGE OF GRAPH WITH BINDING
         return v;
     }
 
-Your prefab must:
+Here your prefab **must**:
 
 * Have a name that matches the name of your element, for example "Enemy"
 * Be located in a Resources folder
@@ -47,7 +49,7 @@ Or you could specify a specific prefab to use.
         return v;
     }
 
-Here your prefab must:
+Here your prefab **must**:
 * Be located in a Resources folder
 * Have a View attached with the name "ElementNameView", for example "EnemyView"
 
