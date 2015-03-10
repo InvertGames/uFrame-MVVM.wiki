@@ -12,8 +12,11 @@ The following pages should help you get familiar with the core concepts of uFram
 * uFrame 102 - [Setting Up Your Project](https://github.com/InvertGames/uFrame/wiki/Setting-Up-Your-Project)
 * uFrame 103 - [Scene Managers](https://github.com/InvertGames/uFrame/wiki/Scene-Managers)
 * uFrame 104 - Subsystems
-* uFrame 105 - Bindings
-* uFrame 106 - [Instantiating Objects and Collections](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
+* uFrame 105 - Elements
+* uFrame 106 - Views
+* uFrame 107 - ViewModels
+* uFrame 108 - Controllers
+* uFrame 109 - [Instantiating Objects and Collections](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
 
 # Advanced Features
 * uFrame 201 - [Computed Properties](https://github.com/InvertGames/uFrame/wiki/Computed-Properties)
