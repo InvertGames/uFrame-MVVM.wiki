@@ -16,7 +16,8 @@ The following pages should help you get familiar with the core concepts of uFram
 * uFrame 106 - [Views](https://github.com/InvertGames/uFrame/wiki/Views)
 * uFrame 107 - [ViewModels](https://github.com/InvertGames/uFrame/wiki/ViewModels)
 * uFrame 108 - [Controllers](https://github.com/InvertGames/uFrame/wiki/Controllers)
-* uFrame 109 - [Instantiating Objects and Collections](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
+* uFrame 109 - [Instantiation Overview](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
+* uFrame 110 - [Collections](https://github.com/InvertGames/uFrame/wiki/Collections)
 
 # Advanced Features
 * uFrame 201 - [Computed Properties](https://github.com/InvertGames/uFrame/wiki/Computed-Properties)
