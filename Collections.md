@@ -4,7 +4,7 @@ Remember that [one of the core concepts](https://github.com/InvertGames/uFrame/w
 ![](http://i.imgur.com/0MShghM.png)
 
 # Scene First Collections
-See [Instantiation Methods and Scenarios](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
+See [Instantiation Scenarios and Methods](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
 
 # Creating Your ViewModel
 Keeping that in mind, the first thing we'd then normally want to take care of is creating and adding our ViewModel to our collection. The logic for this will usually go in our Controller. For example, let's say we have an EnemyManager with a collection of Enemies and a CreateEnemy() command.
