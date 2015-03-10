@@ -3,7 +3,7 @@ Remember that [one of the core concepts](https://github.com/InvertGames/uFrame/w
 
 ![](http://i.imgur.com/0MShghM.png)
 
-# Code First Collections
+# Scene First Collections
 See [Instantiation Methods and Scenarios](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
 
 # Creating Your ViewModel
