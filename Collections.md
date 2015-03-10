@@ -3,10 +3,13 @@ Remember that [one of the core concepts](https://github.com/InvertGames/uFrame/w
 
 ![](http://i.imgur.com/0MShghM.png)
 
+# Code First Collections
+See [Instantiation Methods and Scenarios](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
+
 # Creating Your ViewModel
 Keeping that in mind, the first thing we'd then normally want to take care of is creating and adding our ViewModel to our collection. The logic for this will usually go in our Controller. For example, let's say we have an EnemyManager with a collection of Enemies and a CreateEnemy() command.
 
-IMAGE OF GRAPH
+![](http://i.imgur.com/oyYtP7A.png)
 
 We can call CreateEnemy() any time we want to add an enemy to the collection, and override the command in the EnemyManagerController:
 
@@ -21,7 +24,7 @@ We can call CreateEnemy() any time we want to add an enemy to the collection, an
 # Instantiating Your View
 We then later represent that change in our game by instantiating a game object with a View that points to the correct ViewModel. In your EnemyManagerView you can add a special binding called CreateEnemyView where you'll instantiate your EnemyView.
 
-IMAGE OF GRAPH WITH BINDING
+![](http://i.imgur.com/TUp0ShV.png)
 
     /// This binding will add or remove views based on an element/viewmodel collection.
     public override ViewBase CreateEnemyView(EnemyViewModel item) {
@@ -55,7 +58,7 @@ Here your prefab **must**:
 
 On your EnemyManagerView you can then specify a parent for your game objects to spawn under.
 
-IMAGE OF INSPECTOR
+![](http://i.imgur.com/KWVUZWJ.png)
 
 # Additional Resources
 * [Instantiation Scenarios and Methods](https://github.com/InvertGames/uFrame/wiki/Instantiation-Scenarios-and-Methods)
