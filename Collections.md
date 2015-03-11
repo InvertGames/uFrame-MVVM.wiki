@@ -38,7 +38,7 @@ We then later represent that change in our game by instantiating a game object w
 Here your prefab **must**:
 
 * Have a name that matches the name of your element, for example "Enemy"
-* Be located in a Resources folder
+* Be located in a Resources folder. uFrame will try to find a prefab with a name that matches your element
 * Have a View attached with the name "ElementNameView", for example "EnemyView"
 
 Or you could specify a specific prefab to use.
@@ -52,9 +52,20 @@ Or you could specify a specific prefab to use.
         return v;
     }
 
+or...
+
+    /// This binding will add or remove views based on an element/viewmodel collection.
+    public override ViewBase CreateEnemyView(EnemyViewModel item) {
+
+        // here you can specify a prefab to use, a ViewModel to associate with, and a starting position
+        // the prefab must be located in a Resources folder and have an EnemyView attached
+        var prefab = (GameObject)Resources.Load("SomeFolderWithinResources/SomeOtherFolderIfNeeded/PlayerViewPrefab");
+        var v = InstantiateView(prefab, item);
+        return v;
+    }
+
 Here your prefab **must**:
-* Be located in a Resources folder
-* Have a View attached with the name "ElementNameView", for example "EnemyView"
+* Have an EnemyView attached
 
 On your EnemyManagerView you can then specify a parent for your game objects to spawn under.
 
