@@ -36,11 +36,15 @@ The cool thing about this approach is that unlike Scene Managers, Subsystems all
 # External Subsystems
 If you work in a team you’ll probably appreciate a new feature in 1.5 which allows you to define separated diagrams for draft Subsystems, Elements, and State machines.
 
-![](http://i.imgur.com/YglJkPD.gifv)
+![](http://i.imgur.com/zLqH13O.png)
+
+[(Animated GIF)](http://i.imgur.com/YglJkPD.gifv)
 
 So imagine another guy is working on a subsystem and you do not want to accidentally modify it. What we can do is we can go to our Scene Flow, click this guy here, and choose Create External Subsystem Graph. Then you can choose it here from the menu.
 
-![](http://i.imgur.com/qEPLAKj.gifv)
+![](http://i.imgur.com/0z26ayY.png)
+
+[(Animated GIF)](http://i.imgur.com/qEPLAKj.gifv)
 
 This will bring you inside this Subsystem and you can only work here. I’m going to rename it to something sensible like SocialSystem. And this is probably going to have an Element called SocialManager.
 
