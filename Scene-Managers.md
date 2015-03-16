@@ -1,6 +1,4 @@
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=5jcM4isMZmc
-" target="_blank"><img src="http://img.youtube.com/vi/5jcM4isMZmc/0.jpg" 
-alt="Watch on YouTube" width="480" height="360" border="10" /></a>
+[Watch on YouTube](www.youtube.com/watch?feature=player_embedded&v=5jcM4isMZmc)
 
 # Introduction
 Scene Managers act like bootstrapping objects. Every time you load a scene with a Scene Manager uFrame ensures that everything is loaded and ready to work correctly. Additionally they allow you to use scene transitions. You can define what scenes to load and how to setup your Scene Manager. Finally they allow you to execute any logic during the loading. It’s a good place to generate procedural stuff or load a saved state of the scene.
