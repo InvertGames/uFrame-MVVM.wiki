@@ -1,7 +1,9 @@
-[Watch on YouTube](https://www.youtube.com/watch?v=5jcM4isMZmc)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=5jcM4isMZmc
+" target="_blank"><img src="http://img.youtube.com/vi/5jcM4isMZmc/0.jpg" 
+alt="Watch on YouTube" width="480" height="360" border="10" /></a>
 
 # Introduction
-Scene Managers act like bootstrapping objects. Every time you load a scene with a Scene Manager uFrame ensures that everything is loaded and ready to work correctly. Addiotnally they allow you to use scene transitions. You can define what scenes to load and how to setup your Scene Manager. Finally they allow you to execute any logic during the loading. It’s a good place to generate procedural stuff or load a saved state of the scene.
+Scene Managers act like bootstrapping objects. Every time you load a scene with a Scene Manager uFrame ensures that everything is loaded and ready to work correctly. Additionally they allow you to use scene transitions. You can define what scenes to load and how to setup your Scene Manager. Finally they allow you to execute any logic during the loading. It’s a good place to generate procedural stuff or load a saved state of the scene.
 
 # Defining a Scene Manager
 To define a Scene Manager you should be in the general graph where you define sub systems. Here you can double-click, select "Add Scene Manager", and change its name. However, to make it work you have to tell the Scene Manager what part of your game logic should be loaded with the scene, and that’s why you have to link a sub system to the Scene Manager. The main point here is that the Scene Manager only allows you to have one sub system connected. So for each Scene Manager it’s a good practice to define a single sub system which will incorporate all the other needed sub systems and also expose some scene specific elements.
