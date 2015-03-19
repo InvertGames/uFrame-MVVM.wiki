@@ -43,3 +43,26 @@ All Editable View files need to explicitly derive from its base.  1.5 Editable V
 ###NEW 1.6
 
 `public partial class MyView : MyViewBase {`
+
+
+## Collection View Bindings
+You'll need to fix the overrides for this binding type there has been a name format change.
+Old: Create{CollectionName}View
+  /// This binding will add or remove views based on an element/viewmodel collection.
+    public override ViewBase CreateAsteroidsView(AsteroidViewModel item)
+    {
+        ..etc
+    }
+New: {CollectionName}CreateView
+
+    public override ViewBase AsteroidsCreateView(ViewModel arg1)
+    {
+           ..etc
+    }
+
+  
+This change has occurred because of a more generic binding system.  Its an annoying change, but the benefits of the new binding system will make up for it.
+
+
+
+
