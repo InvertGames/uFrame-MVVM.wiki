@@ -20,7 +20,7 @@ IMPORTANT: Create a new folder with the name of your graph and throw all uFrame 
 ##Step 6:
 Delete all "*.designer.cs" files from this folder.
 
-##Step 6:
+##Step 7:
 Now Save & Compile your project.
 
 #Code Updates
