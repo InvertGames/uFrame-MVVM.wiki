@@ -15,7 +15,13 @@ project diagrams.
 At this point you should be able to select your project in the uFrame designer.  If there are any project issues ("Noted in the project inspector") you will need to correct them as specified.
 
 ##Step 5:
-Once the issues have been corrected. Save & Compile your diagram.
+IMPORTANT: Create a new folder with the name of your graph and throw all uFrame 1.5 code into this folder.
+
+##Step 6:
+Delete all "*.designer.cs" files from this folder.
+
+##Step 6:
+Now Save & Compile your project.
 
 #Code Updates
 ## ViewModel base classes
