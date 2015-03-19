@@ -19,12 +19,11 @@ Once the issues have been corrected. Save & Compile your diagram.
 
 #Code Updates
 ## ViewModel base classes
-ViewModels: All Editable ViewModel files need to explicitly derive from its base.  1.5 Editable ViewModels look like this
-public partial class MyViewModel {
+All Editable ViewModel files need to explicitly derive from its base.  1.5 Editable ViewModels look like this
 
-}
-It should look like this
-public partial class MyViewModel : MyViewModelBase {
+###OLD
+`public partial class MyViewModel {`
 
-}
+###NEW
 
+`public partial class MyViewModel : MyViewModelBase {`
