@@ -33,19 +33,19 @@ Cohesion defines to what degree different **pieces of functionality** are relate
 
 We see a method called Print() and that's great, a Printer should be able to Print(). But we also have:
 
-    PrepareHead(){
+    public void PrepareHead(){
     ....
     }
 
-    LoadInPaper(){
+    public void LoadInPaper(){
     ....
     }
 
-    MakeSomeCoffee(){
+    public void MakeSomeCoffee(){
     ....
     }
 
-    SendEmail(){
+    public void SendEmail(){
     ....
     }
 
