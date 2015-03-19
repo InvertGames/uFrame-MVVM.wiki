@@ -33,3 +33,13 @@ All Editable ViewModel files need to explicitly derive from its base.  1.5 Edita
 ###NEW
 
 `public partial class MyViewModel : MyViewModelBase {`
+
+## View base classes
+All Editable View files need to explicitly derive from its base.  1.5 Editable View look like this
+
+###OLD 1.5
+`public partial class MyView {`
+
+###NEW 1.6
+
+`public partial class MyView : MyViewBase {`
