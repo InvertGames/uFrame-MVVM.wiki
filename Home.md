@@ -27,6 +27,8 @@ The following pages should help you get familiar with the core concepts of uFram
 
 # Programming Tutorials
 * [Coupling and Cohesion](https://github.com/InvertGames/uFrame/wiki/Coupling-and-Cohesion)
+* [DI / IoC Container (Part 1)](https://github.com/InvertGames/uFrame/wiki/DI-&-IoC-Container-(Part-1))
+* [DI / IoC Container (Part 2)](https://github.com/InvertGames/uFrame/wiki/DI-&-IoC-Container-(Part-2))
 
 # Reactive Programming
 * [UniRX Main Page](https://github.com/neuecc/UniRx)
