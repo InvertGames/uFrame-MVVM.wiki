@@ -26,7 +26,15 @@ Finally I can duplicate those, so I’ve got three levels which use the same Sce
 ![](http://i.imgur.com/ScBHuqE.png)
 
 # Defining Transitions
-Now it’s time to define some scene transitions. My menu system has an element called MainMenuRoot. It has a command called ToLevel and it brings a string with it. On the other side in the LevelSystem, my LevelRoot has a ToMainMenu command, which has no argument. What I do is expand my sub system and register my MainMenuRoot as a globally registered instance. And I do the same for my LevelRoot.
+Now it’s time to define some scene transitions. I'll drill into MainMenuSystem, create an element called MainMenuRoot, and give it a command called ToLevel that takes a string argument.
+
+![](http://i.imgur.com/GY0rdAj.png)
+
+On the other side in the LevelSystem, I'll create a LevelRoot Element with a ToMainMenu command with no argument.
+
+![](http://i.imgur.com/nKadJpn.png)
+
+Finally, I'll expand my sub system and register my MainMenuRoot as a globally registered instance. And I do the same for my LevelRoot.
 
 ![](http://i.imgur.com/twAVGav.png)
 
