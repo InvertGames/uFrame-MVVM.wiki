@@ -50,7 +50,7 @@ I have to return some sort of Enumerable which will have all the scenes I should
 
 ![](http://i.imgur.com/ABxETZ2.png)
 
-Now we need to prepare a few things. I’m going to create a new empty object and call it MainMenuRoot. And I’ll drop in MainMenuRootView (Elements/Views tutorial) and tell it to use the globally registered MainMenuRoot instance.
+Now we need to prepare a few things. I’m going to create a new empty object and call it MainMenuRoot. And I’ll drop in MainMenuRootView ([Creating Views](https://github.com/InvertGames/uFrame/wiki/Views) and Views) and tell it to use the globally registered MainMenuRoot instance.
 
 ![](http://i.imgur.com/eCf83iB.png)
 
