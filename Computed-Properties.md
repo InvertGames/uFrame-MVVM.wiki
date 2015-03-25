@@ -21,6 +21,7 @@ The corresponding View can then be used to view the computer property in real ti
 ![](http://i.imgur.com/D0aYCtA.png)
 
 **ADVANCED TECHNIQUE**
+
 uFrame allows computed properties to be made dependent on the child element property of an element. Here we have a link the the employee card. 
 
 ![](http://i.imgur.com/Pd7UUwm.png)
