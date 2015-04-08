@@ -44,6 +44,23 @@ All Editable View files need to explicitly derive from its base.  1.5 Editable V
 
 `public partial class MyView : MyViewBase {`
 
+## Scene Manager Settings base class
+###OLD 1.5
+    using System;
+    using System.Collections;
+    using System.Collections.Generic;
+    using System.Linq;
+
+    public sealed partial class MySceneManagerSettings {
+
+###NEW 1.6
+    using System;
+    using System.Collections;
+    using System.Collections.Generic;
+    using System.Linq;
+
+    [System.SerializableAttribute()]
+    public class MySceneManagerSettings : MySceneManagerSettingsBase {
 
 ## Collection View Bindings
 You'll need to fix the overrides for this binding type there has been a name format change.
