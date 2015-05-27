@@ -59,4 +59,4 @@ We have certain classes doing certain things, and we always know where to look f
 
 Notice how Printer delegates certain tasks to the other classes. Notice also that we have decoupled Printer and its components using Interfaces. This is how you should structure you code: always keep your Cohesion high with a preference for delegation when it makes sense.
 
-Again if you google for ways to decrease Cohesion you will find some patterns and tricks, but delegation is your first and foremost friend when it comes to separating your functionality.
+Again if you google for ways to increase Cohesion you will find some patterns and tricks, but delegation is your first and foremost friend when it comes to separating your functionality.
