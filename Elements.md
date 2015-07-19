@@ -96,23 +96,25 @@ The only exception is special Command Node, allows you to redesign command class
 
 ###Context Menu
 
-Element header
-Rename
-Renames the node. Such a rename will cause changes in the generated code, after you hit save and compile. uFrame will take care about designer files, but sometimes you will have to fix you code
-Open
-Open nodes source code in external editor. You choose to open non-editable designer files or editable _ViewModel_ and _Controller_ files.
-Hide
-Allows to hide nodes that you don’t want to be on the diagram. You can restore node by clicking on the canvas and selecting node from the _Show Item_ -> _<Graph Name>_ menu. It is important to note, that Hide is not the same as Remove, as Node still present in the system and you can show it in any graph, which supports corresponding node type.
-    
-Element’s Property/Collection/Command
-Delete
-Move Up
-Move Down
-Element’s Link head
-Disconnect
-Canvas
-Add new node
-Show Item
+* Element header
+  * **Rename**
+
+    Renames the node. Such a rename will cause changes in the generated code, after you hit save and compile. uFrame will take care about designer files, but sometimes you will have to fix you code
+  * **Open**
+
+    Open nodes source code in external editor. You choose to open non-editable designer files or editable _ViewModel_ and _Controller_ files.
+  * **Hide**
+
+    Allows to hide nodes that you don’t want to be on the diagram. You can restore node by clicking on the canvas and selecting node from the _Show Item_ -> _<Graph Name>_ menu. It is important to note, that Hide is not the same as Remove, as Node still present in the system and you can show it in any graph, which supports corresponding node type.   
+* Element’s Property/Collection/Command
+  * **Delete**
+  * **Move Up**
+  * **Move Down**
+* Element’s Link head
+  * **Disconnect**
+* Canvas
+  * **Add new node**
+  * **Show Item**
 
 ##Code
 
