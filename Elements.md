@@ -1,8 +1,8 @@
-#Basics
+# Basics
 
-##Introduction
+## Introduction
 
-###What an element is?
+### What an element is?
 
 Elements are basic building blocks for the game. They represent the [_ViewModel_](ViewModel) in the [MVVM pattern](MVVM pattern). In the game world it can be a player, weapon, menu screen or any other game entity. Element holds only the data associated with the game’s entity. For example, _Player_ element could contain information about player’s properties like health, running speed, obtained weapons or actions; Shoot, TakeDamage or Die.
 
@@ -16,21 +16,21 @@ Elements in itself doesn’t contain any logic. They are also completely game en
 
 Each element can be represented in the game world through a [View](Views). _View_ is a _MonoBehaviour_ that will take the data from the element and represent it in the game. For example, it’ll play the die animation when the player’s health reaches zero.
 
-###What is it for?
+### What is it for?
 
 You can use it to model the game world entities with their attributes and actions even before making any Unity related stuff. They’ll be later represented visually in the game.
 
-##Designer
+## Designer
 
-###Designer Overview
+### Designer Overview
 
-####Creating New Elements
+#### Creating New Elements
 
 You can add new elements to any [_Subsystem_](Subsystems) graph. To add an element, right-click on the canvas and select _Add Element_.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_91.png)
 
-####Editing Elements
+#### Editing Elements
 
 You can add new attributes (Properties, Collections and Commands) with the “+” button. Each attribute has a name and a type. For commands the type is the command’s argument type.
 
@@ -38,9 +38,9 @@ You can double click on the Element’s header to go into the Element graph. Som
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_92.png)
 
-###Element Attributes
+### Element Attributes
 
-####Properties
+#### Properties
 
 Properties are like a C# class properties but more powerfull. When changed, they can invoke [_State Machine_](Reactive State Machines) transitions and [_Computed Properties_](Computed Properties). (Read more in the [Code section](#code)).
 
@@ -56,7 +56,7 @@ Linking a property to a view can make it a [Scene Property](Scene Properties)
 
 Use them to define entity’s features like health, damage, etc.
 
-####Collections
+#### Collections
 
 Collections can store multiple elements of the same type like multiple menu screens that can be displayed/hidden on demand.
 
@@ -64,7 +64,7 @@ Collections can store multiple elements of the same type like multiple menu scre
 
 You can subscribe to changes in the collections and execute custom actions when an element is added/removed from the list.
 
-####Commands
+#### Commands
 
 Commands allow to change data inside an element. If player gets damage, the _TakeDamage_ command can be executed to descrease the player’s health. Usually, the _ViewModel_ data should not be changed directly but only through the use of the defined commands. There are however use cases where VMs data can be changed directly from the _View_ (through bindings) or by [_Services_](Services).
 
@@ -74,7 +74,7 @@ The actual implementation of the command is not stored inside the _ViewModel_ bu
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/uFrame_MVVM_flow.png)
 
-###Linking Elements Together
+### Linking Elements Together
 
 **How to link elements together?**
 
@@ -94,7 +94,7 @@ If you make a connection from a _Command_ to another node, then the command will
 
 The only exception is special Command Node, allows you to redesign command class using the diagram. This allows you to define properties and collections right on the diagram.
 
-###Context Menu
+### Context Menu
 
 * Element header
   * **Rename**
@@ -116,57 +116,59 @@ The only exception is special Command Node, allows you to redesign command class
   * **Add new node**
   * **Show Item**
 
-##Code
+## Code
 
-###How elements are represented in the code?
+### How elements are represented in the code?
 After creating an _Element_, setting its properties and recompiling, uFrame will create two editable files: _{ElementName}ViewModel_ and _{ElementName}Controller_.
 
 Each of those files is empty by default and is intended to by filled with implementation by the user.
 
 Each file inherits from a base class (_{ElementName}ViewModeBase_ and _{ElementName}ControllerBase_ respectively) that conteins all the data represented by the _Element_ node in the designer (the graph) and MVVM methods.
 
-###ViewModel
+### ViewModel
 
 [_ViewModel_](ViewModel) is a class where all the data associated with a game entity is kept. You can also implement there [Computed Properties](Computed Properties), initialize [State Machines](Reactive State Machines), implement your own serialization methods  and define any other methods you need.
 
-###Controller
+### Controller
 
 [_Controller_](Controller) is created along with the _ViewModel_ and it’s responsible for implementing logic behind the _ViewModel_. Any command that is specified in the graph _Element_ will be implemented here.
 
 [Add example code]
 
-#Advanced
+# Advanced
 
-##Properties
-
-(use cases, ..)
-
-##Collections
+## Properties
 
 (use cases, ..)
 
-##Commands
+## Collections
 
 (use cases, ..)
 
-##Inheritance
+## Commands
+
+(use cases, ..)
+
+## Inheritance
 
 You can connect two elements together to make one of the inherit all attributes from the other one. In the example below, _SettingsScreen_ Element will contain the _IsActive_ property and _Close_ command of its parent _SubScreen_.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_97.png)
 
-##Code
+## Code
 Generated code (behind the scenes).
 All elements defined in the designer will be converted to C# code after hitting the _Save & Compile_ button. uFrame will split the code into editable files (classes) which can be edited by the user and non-editable which should not be edited. The non-editable files will be regenerated after each assembly reload (recompilation).
 
 For more info see the topic [uFrame File Structure](uFrame File Structure).
 
-#Tips
+# Tips
 How to organize elements
 
-#FAQ
+# FAQ
 
-#Troubleshooting
+# Troubleshooting
 
-#Archive
-If you have any suggestions regarding this page, please create an issue.
+# Archive
+
+# Contribute
+If you have any suggestions regarding this page, please create an issue and describe the change you would like to suggest.
