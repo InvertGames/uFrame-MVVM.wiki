@@ -127,7 +127,7 @@ Each file inherits from a base class (_{ElementName}ViewModeBase_ and _{ElementN
 
 ###ViewModel
 
-[_ViewModel_](ViewModel) is a class where all the data associated with a game entity is kept. You can also implement there [Computed Properties](Computed Properties), initialize [State Machines](State Machines), implement your own serialization methods  and define any other methods you need.
+[_ViewModel_](ViewModel) is a class where all the data associated with a game entity is kept. You can also implement there [Computed Properties](Computed Properties), initialize [State Machines](Reactive State Machines), implement your own serialization methods  and define any other methods you need.
 
 ###Controller
 
