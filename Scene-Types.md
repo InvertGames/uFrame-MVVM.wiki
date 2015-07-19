@@ -8,7 +8,7 @@ This root game object needs to have attached a _Scene Type_ component in order t
 
 _Scene Type_ node defines how to load a scene and allows for unloading the scene. You can create a _Scene Type_ node in the _MVVMGraph_ in the designer.
 
-![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_100.png)
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_102.png)
 
 ## Generated Scene Types
 
