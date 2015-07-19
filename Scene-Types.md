@@ -1,6 +1,14 @@
 # Introduction
 
-Scene Types exist on the root game object of a scene. These components need to live on the root game-object of the scene. This allows uFrame to know what scene has been loaded and to keep a reference for removing this scene when needed. 
+In order to load/unload a scene with uFrame, a scene must contains a single root game object that is a parent to all other game objects in the scene.
+
+This root game object needs to have attached a _Scene Type_ component in order to be recognized by uFrame as a root game object.
+
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_101.png)
+
+_Scene Type_ node defines how to load a scene and allows for unloading the scene. You can create a _Scene Type_ node in the _MVVMGraph_ in the designer.
+
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_100.png)
 
 ## Generated Scene Types
 
