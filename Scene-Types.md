@@ -12,8 +12,6 @@ _Scene Type_ node defines how to load a scene and allows for unloading the scene
 
 ## Generated Scene Types
 
-The scene type is a mono behaviour that will go on your root scene object. This allows uFrame to associate a game object so it can easily be destroyed when you want to unload a scene. This also allows uFrame to listen for when the scene has actually been loaded. 
-
 Example _UIScene.designer.cs_
 
 ```csharp
@@ -56,7 +54,7 @@ public class UISceneBase : Scene {
 
 A scene loader is generated for every scene type that exists in the graph.
 
-The scene loader lives as a gameobject on the uFrame Kernel, when the same corresponding 'Scene Type' has been loaded, the scene loader will get a reference to the scene type and allow you to load it accordingly. This gives very fine grained control on how scenes are loaded and unloaded. 
+The scene loader lives as a game object on the [uFrame Kernel](uFrame Kernel). When a scene with the corresponding _Scene Type_ is loaded, the scene loader will get a reference to the _Scene Type_ instance and allow you to load the scene accordingly. That gives a very fine grained control on how scenes are loaded and unloaded. 
 
 Example _UIScene.designer.cs_
 
