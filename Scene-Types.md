@@ -1,4 +1,4 @@
-# Introduction
+# Scene Types
 
 In order to load/unload scene with uFrame, a scene must contain a single root game object that is a parent to all other game objects in the scene.
 
