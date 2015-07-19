@@ -42,7 +42,7 @@ You can double click on the Element’s header to go into the Element graph. Som
 
 ####Properties
 
-Properties are like a C# class properties but more powerfull. When changed, they can invoke [State Machine](Reactive State Machines) transitions and [Computed Properties](Computed Properties). (Read more in the [Code section](#code)).
+Properties are like a C# class properties but more powerfull. When changed, they can invoke [_State Machine_](Reactive State Machines) transitions and [_Computed Properties_](Computed Properties). (Read more in the [Code section](#code)).
 
 You can select the property type from a list:
 
