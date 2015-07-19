@@ -171,4 +171,4 @@ How to organize elements
 # Archive
 
 # Contribute
-If you have any suggestions regarding this page, please create an issue and describe the change you would like to suggest.
+If you would like to contribute to this page, please create an issue and describe the change you would like to suggest.
