@@ -1,8 +1,8 @@
 # Introduction
 
-In order to load/unload a scene with uFrame, a scene must contains a single root game object that is a parent to all other game objects in the scene.
+In order to load/unload scene with uFrame, a scene must contain a single root game object that is a parent to all other game objects in the scene.
 
-This root game object needs to have attached a _Scene Type_ component in order to be recognized by uFrame as a root game object.
+This root game object needs to have a _Scene Type_ component attached in order to be recognized by uFrame as a root game object.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_101.png)
 
