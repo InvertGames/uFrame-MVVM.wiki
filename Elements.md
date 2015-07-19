@@ -26,7 +26,7 @@ You can use it to model the game world entities with their attributes and action
 
 ####Creating New Elements
 
-You can add new elements to any [subsystem](Subsystems) graph. To add an element, right-click on the canvas and select _Add element_.
+You can add new elements to any [_Subsystem_](Subsystems) graph. To add an element, right-click on the canvas and select _Add Element_.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_91.png)
 
