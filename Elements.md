@@ -52,9 +52,7 @@ or you can drag another element, [Type Reference](Type References), [Enum](Enums
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_94.png)
 
-Linking a property to a view can make it a [Scene Property](Scene Properties)
-
-Use them to define entity’s features like health, damage, etc.
+Linking a property to a view can make it a [Scene Property](Scene Properties).
 
 #### Collections
 
