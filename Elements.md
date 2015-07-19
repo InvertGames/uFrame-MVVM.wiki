@@ -65,16 +65,20 @@ The actual implementation of the command is not stored inside the _ViewModel_ bu
 ###Linking Elements Together
 
 **How to link elements together?**
+
 Hover over the Element’s header or any of it’s attributes/commands. You’ll see a black arrow. Click the arrow and while holding the mouse button, move the end of the connection line to the enter point of other diagram node.
 
 **What does it mean to link an element?**
+
 It really depends on what node types are linked with the element.
 
-Anything you connect with a _Property_ field becomes the property type. 
+I you make a connection from a property to another node then the node’s type will become type of the property. The same is true for _Collections_.
 
-Anything you connect with a _Collection_ field becomes type of the collection. You can think of it as `IList<nodeType>`. In fact, collections as well as properties and commands are implemented in a more advanced way. You can read about it [here](some page with detailed explanation how properties, collections and commands are implemented).
+You can think of a _Collection_ as a `IList<nodeType>`. In fact, collections as well as properties and commands are implemented in a more advanced way. You can read about it [here](some page with detailed explanation how properties, collections and commands are implemented).
 
-Anything connected to the _Command_ field becomes type of the parameter passed to the command. The only exception is special Command Node, allows you to redesign command class using the diagram. This allows you to define properties and collections right on the diagram.
+If you make a connection from a _Command_ to another node, then the command will accept a parameter of a type of that node. 
+
+The only exception is special Command Node, allows you to redesign command class using the diagram. This allows you to define properties and collections right on the diagram.
 
 ###Context Menu
 
