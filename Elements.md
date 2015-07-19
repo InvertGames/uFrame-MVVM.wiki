@@ -6,7 +6,7 @@
 
 Elements are basic building blocks for the game. They represent the [_ViewModel_](ViewModel) in the [MVVM](MVVM) pattern. In the game world it can be a player, weapon, menu screen or any other game entity. Element holds only the data associated with the game’s entity. For example, _Player_ element could contain information about player’s properties like health, running speed, obtained weapons or actions; _Shoot_, _TakeDamage_ or _Die_.
 
-
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_90.png)
 
 Technically, an _Element_ is a node defined in the graph that contains informations used to create _ViewModel_ and _Controller_ classes.
 
@@ -28,11 +28,15 @@ You can use it to model the game world entities with their attributes and action
 
 You can add new elements to any [subsystem](Subsystems) graph. To add an element, right-click on the canvas and select _Add element_.
 
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_91.png)
+
 ####Editing Elements
 
 You can add new attributes (Properties, Collections and Commands) with the “+” button. Each attribute has a name and a type. For commands the type is the command’s argument type.
 
 You can double click on the Element’s header to go into the Element graph. Some nodes and connections can be added only there.
+
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_92.png)
 
 ###Element Attributes
 
@@ -42,7 +46,11 @@ Properties are like a C# class properties but more powerfull. When changed, they
 
 You can select the property type from a list:
 
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_93.png)
+
 or you can drag another element, [Type Reference](Type Reference), [Enum](Enum) or [StateMachine](StateMachine) to use its type:
+
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_94.png)
 
 Linking a property to a view can make it a [Scene Property](Scene Properties)
 
@@ -51,6 +59,8 @@ Use them to define entity’s features like health, damage, etc.
 ####Collections
 
 Collections can store multiple elements of the same type like multiple menu screens that can be displayed/hidden on demand.
+
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_95.png)
 
 You can subscribe to changes in the collections and execute custom actions when an element is added/removed from the list.
 
@@ -62,11 +72,15 @@ Commands allow to change data inside an element. If player gets damage, the _Tak
 
 The actual implementation of the command is not stored inside the _ViewModel_ but inside its [controller](Controllers). When a ViewModel’s command gets called, it executes the command’s implementation defined in the controller. The controller then changes the _ViewModel_ data what next triggers [bindings](Bindings) defined in the _View_.
 
+
+
 ###Linking Elements Together
 
 **How to link elements together?**
 
 Hover over the Element’s header or any of it’s attributes/commands. You’ll see a black arrow. Click the arrow and while holding the mouse button, move the end of the connection line to the enter point of other diagram node.
+
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_96.png)
 
 **What does it mean to link an element?**
 
@@ -137,6 +151,7 @@ Each file inherits from a base class (_{ElementName}ViewModeBase_ and _{ElementN
 
 You can connect two elements together to make one of the inherit all attributes from the other one. In the example below, _SettingsScreen_ Element will contain the _IsActive_ property and _Close_ command of its parent _SubScreen_.
 
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_97.png)
 
 ##Code
 Generated code (behind the scenes).
