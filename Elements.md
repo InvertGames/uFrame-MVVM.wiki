@@ -4,7 +4,7 @@
 
 ###What an element is?
 
-Elements are basic building blocks for the game. They represent the [_ViewModel_](ViewModel) in the [MVVM pattern](MVVM). In the game world it can be a player, weapon, menu screen or any other game entity. Element holds only the data associated with the game’s entity. For example, _Player_ element could contain information about player’s properties like health, running speed, obtained weapons or actions; _Shoot_, _TakeDamage_ or _Die_.
+Elements are basic building blocks for the game. They represent the [_ViewModel_](ViewModel) in the [MVVM pattern](MVVM pattern). In the game world it can be a player, weapon, menu screen or any other game entity. Element holds only the data associated with the game’s entity. For example, _Player_ element could contain information about player’s properties like health, running speed, obtained weapons or actions; _Shoot_, _TakeDamage_ or _Die_.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_90.png)
 
