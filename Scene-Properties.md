@@ -14,5 +14,7 @@ After recompilation, uFrame will add to the View new methods that allow to updat
 
 `Get{PropertyName}Observable`
 
+If this method is implemented then the `Calculate{PropertyName}` won't be called.
+
 ## Resources
 [uFrame 1.5 - Scene Properties Youtube Video](https://www.youtube.com/watch?v=shlvL6Fhq8o)
