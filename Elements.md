@@ -48,7 +48,7 @@ You can select the property type from a list:
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_93.png)
 
-or you can drag another element, [Type Reference](Type References), [Enum](Enum) or [StateMachine](StateMachine) to use its type:
+or you can drag another element, [Type Reference](Type References), [Enum](Enums) or [StateMachine](StateMachine) to use its type:
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_94.png)
 
