@@ -72,7 +72,7 @@ Commands allow to change data inside an element. If player gets damage, the _Tak
 
 The actual implementation of the command is not stored inside the _ViewModel_ but inside its [controller](Controllers). When a ViewModel’s command gets called, it executes the command’s implementation defined in the controller. The controller then changes the _ViewModel_ data what next triggers [bindings](Bindings) defined in the _View_.
 
-
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/uFrame_MVVM_flow.png)
 
 ###Linking Elements Together
 
