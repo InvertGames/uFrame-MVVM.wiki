@@ -165,7 +165,8 @@ For more info see the topic [uFrame File Structure](uFrame File Structure).
 How to organize elements
 
 #FAQ
-Troubleshooting
+
+#Troubleshooting
 
 #Archive
 If you have any suggestions regarding this page, please create an issue.
