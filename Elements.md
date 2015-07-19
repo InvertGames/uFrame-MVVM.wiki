@@ -10,7 +10,7 @@ Elements are basic building blocks for the game. They represent the [_ViewModel_
 
 Technically, an _Element_ is a node defined in the graph that contains informations used to create _ViewModel_ and _Controller_ classes.
 
-[add sinitreo diagram here]
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/node_to_code_generation.png)
 
 Elements in itself doesn’t contain any logic. They are also completely game engine independent meaning that they have no knowledge of Unity related elements like game objects or components.
 
