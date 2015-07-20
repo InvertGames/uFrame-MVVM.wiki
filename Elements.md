@@ -90,8 +90,6 @@ You can think of a _Collection_ as a `IList<nodeType>`. In fact, collections as 
 
 If you make a connection from a _Command_ to another node, then the command will accept a parameter of a type of that node. 
 
-The only exception is special Command Node, allows you to redesign command class using the diagram. This allows you to define properties and collections right on the diagram.
-
 ### Context Menu
 
 * Element header
