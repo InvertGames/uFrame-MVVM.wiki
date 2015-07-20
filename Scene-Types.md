@@ -10,7 +10,7 @@ _Scene Type_ node defines how to load a scene and allows for unloading the scene
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_102.png)
 
-## Generated code
+## Generated Code
 
 ### Scene Type
 
