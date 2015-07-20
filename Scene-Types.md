@@ -75,11 +75,17 @@ Publish(new LoadSceneCommand() {
 });
 ```
 
+When the scene loads, you can make use of those settings from the `LoadScene()` method of the scene's loader class.
+
 ### Scene Loader
 
 A scene loader is generated for every scene type that exists in the graph.
 
-The scene loader lives as a game object on the [uFrame Kernel](uFrame Kernel). When a scene with the corresponding _Scene Type_ is loaded, the scene loader will get a reference to the _Scene Type_ instance and allow you to load the scene accordingly. That gives a very fine grained control on how scenes are loaded and unloaded. 
+The scene loader lives as a game object on the [uFrame Kernel](uFrame Kernel). 
+
+[picture]
+
+When a scene with the corresponding _Scene Type_ is loaded, the scene loader will get a reference to the _Scene Type_ instance and pass to the `LoadScene()` method. There you can use this settings to setup the scene properly. That gives a very fine grained control on how scenes are loaded and unloaded. 
 
 Example _UIScene.designer.cs_
 
