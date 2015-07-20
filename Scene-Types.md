@@ -10,7 +10,9 @@ _Scene Type_ node defines how to load a scene and allows for unloading the scene
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_102.png)
 
-## Generated Scene Types
+## Generated code
+
+### Scene Type
 
 Example _UIScene.designer.cs_
 
@@ -50,7 +52,30 @@ public class UISceneBase : Scene {
 }
 ```
 
-## Generated Scene Loaders
+### Scene Type Settings
+
+In the `{SceneName}SceneSettings` class you can specify properties that can be passed along to the scene when it's loaded.
+
+```csharp
+public class UISceneSettings : UISceneSettingsBase {
+    public int Width { get; set; }
+    public int Height { get; set; }
+}
+```
+
+You can specify those settings when loading a scene with a `LoadSceneCommand()`.
+
+```csharp
+Publish(new LoadSceneCommand() {
+    SceneName = sceneName,
+    Settings = new UISceneSettings() {
+        Width = 640,
+        Height = 480
+    }
+});
+```
+
+### Scene Loader
 
 A scene loader is generated for every scene type that exists in the graph.
 
