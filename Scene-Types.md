@@ -87,6 +87,11 @@ The scene loader lives as a game object on the [uFrame Kernel](uFrame Kernel).
 
 When a scene with the corresponding _Scene Type_ is loaded, the scene loader will get a reference to the _Scene Type_ instance and pass to the `LoadScene()` method. There you can use this settings to setup the scene properly. That gives a very fine grained control on how scenes are loaded and unloaded. 
 
+Below is an example of a loader class generated automatically for the _UISceneType_. It has two methods: 
+
+* `LoadScene()` that will be called after the scene is loaded additively by the Unity's `LoadSceneAdditively()` method. The process of loading the scene with the Unity's method is called _Instantiation_.
+* `UnloadScene()` that is called right before the scene is unloaded (the scene root game object is destroyed).
+
 Example _UIScene.designer.cs_
 
 ```csharp
