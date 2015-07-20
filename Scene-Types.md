@@ -84,7 +84,7 @@ When the scene loads, you can make use of those settings from the `LoadScene()` 
 
 A scene loader is generated for every scene type that exists in the graph.
 
-Scene loaders live as a game objects on the [uFrame Kernel](uFrame Kernel). 
+Scene loaders live as game objects on the [uFrame Kernel](uFrame Kernel). 
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_103.png)
 
