@@ -4,17 +4,17 @@
 
 ### What an element is?
 
-Elements are basic building blocks for the game. They represent the [_ViewModel_](ViewModel) in the [MVVM pattern](MVVM pattern). In the game world it can be a player, weapon, menu screen or any other game entity. Element holds only the data associated with the game’s entity. For example, _Player_ element could contain information about player’s properties like health, running speed, obtained weapons or actions; Shoot, TakeDamage or Die.
+Elements are basic building blocks for the game. They represent the [ViewModel](ViewModel) in the [MVVM pattern](MVVM pattern). In the game world it can be a player, weapon, menu screen or any other game entity. Element holds only the data associated with the game’s entity. For example, Player element could contain information about player’s properties like health, running speed, obtained weapons or actions; Shoot, TakeDamage or Die.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_90.png)
 
-Technically, an _Element_ is a node defined in the graph that contains informations used to create _ViewModel_ and _Controller_ classes.
+Technically, an Element is a node defined in the graph that contains informations used to create ViewModel and Controller classes.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/node_to_code_generation.png)
 
 Elements in itself doesn’t contain any logic. They are also completely game engine independent meaning that they have no knowledge of Unity related elements like game objects or components.
 
-Each element can be represented in the game world through a [View](Views). _View_ is a _MonoBehaviour_ that will take the data from the element and represent it in the game. For example, it’ll play the die animation when the player’s health reaches zero.
+Each element can be represented in the game world through a [View](Views). View is a MonoBehaviour that will take the data from the element and represent it in the game. For example, it’ll play the die animation when the player’s health reaches zero.
 
 ### What is it for?
 
@@ -24,7 +24,7 @@ You can use it to model the game world entities with their attributes and action
 
 #### Properties
 
-Properties are like a C# class properties but more powerfull. When changed, they can invoke [_State Machine_](Reactive State Machines) transitions and [_Computed Properties_](Computed Properties). (Read more in the [Code section](#code)).
+Properties are like a C# class properties but more powerfull. When changed, they can invoke [State Machine](Reactive State Machines) transitions and [Computed Properties](Computed Properties). (Read more in the [Code section](#code)).
 
 You can select the property type from a list:
 
@@ -46,21 +46,21 @@ You can subscribe to changes in the collections and execute custom actions when 
 
 #### Commands
 
-Commands allow to change data inside an element. If player gets damage, the _TakeDamage_ command can be executed to descrease the player’s health. Usually, the _ViewModel_ data should not be changed directly but only through the use of the defined commands. There are however use cases where VMs data can be changed directly from the _View_ (through bindings) or by [_Services_](Services).
+Commands allow to change data inside an element. If player gets damage, the TakeDamage command can be executed to descrease the player’s health. Usually, the ViewModel data should not be changed directly but only through the use of the defined commands. There are however use cases where VMs data can be changed directly from the View (through bindings) or by [Services](Services).
 
 [link to an example]
 
-The actual implementation of the command is not stored inside the _ViewModel_ but inside its [controller](Controllers). When a ViewModel’s command gets called, it executes the command’s implementation defined in the controller. The controller then changes the _ViewModel_ data what next triggers [bindings](Bindings) defined in the _View_.
+The actual implementation of the command is not stored inside the ViewModel but inside its [controller](Controllers). When a ViewModel’s command gets called, it executes the command’s implementation defined in the controller. The controller then changes the ViewModel data what next triggers [bindings](Bindings) defined in the View.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/uFrame_MVVM_flow.png)
 
 ## Nodes can you link to the Element node
 
-I you make a connection from a property to another node then the node’s type will become type of the property. The same is true for _Collections_.
+I you make a connection from a property to another node then the node’s type will become type of the property. The same is true for Collections.
 
-You can think of a _Collection_ as a `IList<nodeType>`. In fact, collections as well as properties and commands are implemented in a more advanced way. You can read about it [here](some page with detailed explanation how properties, collections and commands are implemented).
+You can think of a Collection as a `IList<nodeType>`. In fact, collections as well as properties and commands are implemented in a more advanced way. You can read about it [here](some page with detailed explanation how properties, collections and commands are implemented).
 
-If you make a connection from a _Command_ to another node, then the command will accept a parameter of a type of that node. 
+If you make a connection from a Command to another node, then the command will accept a parameter of a type of that node. 
 
 ### Context Menu
 
@@ -68,24 +68,26 @@ You have separate context menu for the node header and its attributes. Most of t
 
 * **Hide**
 
-    Allows to hide nodes that you don’t want to be on the diagram. You can restore node by clicking on the canvas and selecting node from the _Show Item_ -> _<Graph Name>_ menu. It is important to note, that Hide is not the same as Remove, as Node still present in the system and you can show it in any graph, which supports corresponding node type.   
+    Allows to hide nodes that you don’t want to be on the diagram. You can restore node by clicking on the canvas and selecting node from the Show Item -> <Graph Name> menu. It is important to note, that Hide is not the same as Remove, as Node still present in the system and you can show it in any graph, which supports corresponding node type.   
 
 ## Code
 
 ### How elements are represented in the code?
-After creating an _Element_, setting its properties and recompiling, uFrame will create two editable files: _{ElementName}ViewModel_ and _{ElementName}Controller_.
+After creating an Element, setting its properties and recompiling, uFrame will create two editable files: {ElementName}ViewModel and {ElementName}Controller.
 
 Each of those files is empty by default and is intended to by filled with implementation by the user.
 
-Each file inherits from a base class (_{ElementName}ViewModeBase_ and _{ElementName}ControllerBase_ respectively) that conteins all the data represented by the _Element_ node in the designer (the graph) and MVVM methods.
+Each file inherits from a base class that contains all the data represented by the Element node in the designer (the graph) and MVVM methods.
+
+Read more about [ViewModelBase](ViewModelBase) and [ControllerBase](ControllerBase) base classes.
 
 ### ViewModel
 
-[_ViewModel_](ViewModel) is a class where all the data associated with a game entity is kept. You can also implement there [Computed Properties](Computed Properties), initialize [State Machines](Reactive State Machines), implement your own serialization methods  and define any other methods you need.
+[ViewModel](ViewModel) is a class where all the data associated with a game entity is kept. You can also implement there [Computed Properties](Computed Properties), initialize [State Machines](Reactive State Machines), implement your own serialization methods  and define any other methods you need.
 
 ### Controller
 
-[_Controller_](Controller) is created along with the _ViewModel_ and it’s responsible for implementing logic behind the _ViewModel_. Any command that is specified in the graph _Element_ will be implemented here.
+[Controller](Controller) is created along with the ViewModel and it’s responsible for implementing logic behind the ViewModel. Any command that is specified in the graph Element will be implemented here.
 
 [Add example code]
 
@@ -93,13 +95,13 @@ Each file inherits from a base class (_{ElementName}ViewModeBase_ and _{ElementN
 
 ## Inheritance
 
-You can connect two elements together to make one of the inherit all attributes from the other one. In the example below, _SettingsScreen_ Element will contain the _IsActive_ property and _Close_ command of its parent _SubScreen_.
+You can connect two elements together to make one of the inherit all attributes from the other one. In the example below, SettingsScreen Element will contain the IsActive property and Close command of its parent SubScreen.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_97.png)
 
 ## Code
 Generated code (behind the scenes).
-All elements defined in the designer will be converted to C# code after hitting the _Save & Compile_ button. uFrame will split the code into editable files (classes) which can be edited by the user and non-editable which should not be edited. The non-editable files will be regenerated after each assembly reload (recompilation).
+All elements defined in the designer will be converted to C# code after hitting the Save & Compile button. uFrame will split the code into editable files (classes) which can be edited by the user and non-editable which should not be edited. The non-editable files will be regenerated after each assembly reload (recompilation).
 
 For more info see the topic [uFrame File Structure](uFrame File Structure).
 
