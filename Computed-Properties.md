@@ -7,3 +7,5 @@
 # FAQ
 
 #### How to bind Computed Property to a collection change?
+
+there is something like Get<ComputedProperty>Delegate which returns Observables which are used to determinate when to update the computed property
