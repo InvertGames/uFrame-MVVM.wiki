@@ -110,7 +110,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 
-
 public class UISceneLoaderBase : SceneLoader<UIScene> {
     
     protected override IEnumerator LoadScene(UIScene scene, Action<float, string> progressDelegate) {
@@ -120,5 +119,17 @@ public class UISceneLoaderBase : SceneLoader<UIScene> {
     protected override IEnumerator UnloadScene(UIScene scene, Action<float, string> progressDelegate) {
         yield break;
     }
+}
+```
+
+Example of using the defined settings in the `LoadScene` method.
+
+```csharp
+// This ViewModel must be added to the subsystem instances in the designer.
+[inject] public MenuScreenViewModel MenuScreen;
+
+protected override IEnumerator LoadScene(UIScene scene, Action<float, string> progressDelegate) {
+    MenuScreen.Width = scene.Settings.Width;
+    MenuScreen.Height = scene.Settings.Height;   
 }
 ```
