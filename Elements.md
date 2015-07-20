@@ -75,9 +75,7 @@ You have separate context menu for the node header and its attributes. Most of t
 ### How elements are represented in the code?
 After creating an Element, setting its properties and recompiling, uFrame will create two editable files: {ElementName}ViewModel and {ElementName}Controller.
 
-Each of those files is empty by default and is intended to by filled with implementation by the user.
-
-Each file inherits from a base class that contains all the data represented by the Element node in the designer (the graph) and MVVM methods.
+Each of those files is empty by default and is intended to by filled with implementation by the user. All the attributes specified in the diagram and the MVVM code are specified in their base classes.
 
 Read more about [ViewModelBase](ViewModelBase) and [ControllerBase](ControllerBase) base classes.
 
