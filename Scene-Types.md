@@ -84,9 +84,9 @@ When the scene loads, you can make use of those settings from the `LoadScene()` 
 
 A scene loader is generated for every scene type that exists in the graph.
 
-The scene loader lives as a game object on the [uFrame Kernel](uFrame Kernel). 
+Scene loaders live as a game objects on the [uFrame Kernel](uFrame Kernel). 
 
-[picture]
+![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_103.png)
 
 When a scene with the corresponding _Scene Type_ is loaded, the scene loader will get a reference to the _Scene Type_ instance and pass it to the `LoadScene()` method. There you can use those settings to setup the scene properly. That gives a very fine grained control on how scenes are loaded and unloaded. 
 
