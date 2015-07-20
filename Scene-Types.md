@@ -14,7 +14,7 @@ _Scene Type_ node defines how to load a scene and allows for unloading the scene
 
 ### Scene Type
 
-Below is an example of a scene base class that is automatically generated from the designer. It has a `DefaultKernelScene` property that defines the [kernel scene](Kernel Scene) that will be used with the scene and a Settings property that will contain all settings passed to the loaded scene.
+Below is an example of a scene base class that is automatically generated from the designer. It has a `DefaultKernelScene` property that defines the [kernel scene](Kernel Scene) that will be used with the scene and a Settings property that will contain all settings passed to the scene during loading.
 
 Example _UIScene.designer.cs_
 
