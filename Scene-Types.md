@@ -59,6 +59,7 @@ public class UISceneBase : Scene {
 In the `{SceneName}SceneSettings` class you can specify properties that can be passed along to the scene when it's loaded.
 
 ```csharp
+// Example settings for the UIScene scene type.
 public class UISceneSettings : UISceneSettingsBase {
     public int Width { get; set; }
     public int Height { get; set; }
@@ -87,7 +88,7 @@ The scene loader lives as a game object on the [uFrame Kernel](uFrame Kernel).
 
 [picture]
 
-When a scene with the corresponding _Scene Type_ is loaded, the scene loader will get a reference to the _Scene Type_ instance and pass to the `LoadScene()` method. There you can use this settings to setup the scene properly. That gives a very fine grained control on how scenes are loaded and unloaded. 
+When a scene with the corresponding _Scene Type_ is loaded, the scene loader will get a reference to the _Scene Type_ instance and pass it to the `LoadScene()` method. There you can use those settings to setup the scene properly. That gives a very fine grained control on how scenes are loaded and unloaded. 
 
 Below is an example of a loader class generated automatically for the _UISceneType_. It has two methods: 
 
