@@ -54,7 +54,7 @@ The actual implementation of the command is not stored inside the ViewModel but 
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/uFrame_MVVM_flow.png)
 
-## Nodes can you link to the Element node
+### Nodes can you link to the Element node
 
 I you make a connection from a property to another node then the node’s type will become type of the property. The same is true for Collections.
 
