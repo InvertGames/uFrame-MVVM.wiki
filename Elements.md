@@ -157,14 +157,6 @@ All elements defined in the designer will be converted to C# code after hitting 
 
 For more info see the topic [uFrame File Structure](uFrame File Structure).
 
-# Tips
-How to organize elements
-
-# FAQ
-
-# Troubleshooting
-
-# Archive
-
 # Contribute
-If you would like to contribute to this page, please create an issue and describe the change you would like to suggest.
+
+If you would like to contribute to this page, please create an issue and describe changes you would like to make.
