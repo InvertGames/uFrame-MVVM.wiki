@@ -129,6 +129,7 @@ Example of using the defined settings in the `LoadScene` method.
 
 ```csharp
 // This ViewModel must be added to the subsystem instances in the designer.
+// See Subsystems wiki page for details.
 [inject] public MenuScreenViewModel MenuScreen;
 
 protected override IEnumerator LoadScene(UIScene scene, Action<float, string> progressDelegate) {
