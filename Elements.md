@@ -20,24 +20,6 @@ Each element can be represented in the game world through a [View](Views). _View
 
 You can use it to model the game world entities with their attributes and actions even before making any Unity related stuff. They’ll be later represented visually in the game.
 
-## Designer
-
-### Designer Overview
-
-#### Creating New Elements
-
-You can add new elements to any [_Subsystem_](Subsystems) graph. To add an element, right-click on the canvas and select _Add Element_.
-
-![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_91.png)
-
-#### Editing Elements
-
-You can add new attributes (Properties, Collections and Commands) with the “+” button. Each attribute has a name and a type. For commands the type is the command’s argument type.
-
-You can double click on the Element’s header to go into the Element graph. Some nodes and connections can be added only there.
-
-![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_92.png)
-
 ### Element Attributes
 
 #### Properties
@@ -72,17 +54,7 @@ The actual implementation of the command is not stored inside the _ViewModel_ bu
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/uFrame_MVVM_flow.png)
 
-### Linking Elements Together
-
-**How to link elements together?**
-
-Hover over the Element’s header or any of it’s attributes/commands. You’ll see a black arrow. Click the arrow and while holding the mouse button, move the end of the connection line to the enter point of other diagram node.
-
-![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_96.png)
-
-**What does it mean to link an element?**
-
-It really depends on what node types are linked with the element.
+## Nodes can you link to the Element node
 
 I you make a connection from a property to another node then the node’s type will become type of the property. The same is true for _Collections_.
 
@@ -92,25 +64,11 @@ If you make a connection from a _Command_ to another node, then the command will
 
 ### Context Menu
 
-* Element header
-  * **Rename**
+You have separate context menu for the node header and its attributes. Most of the options is self-explanatory. Other are explained below:
 
-    Renames the node. Such a rename will cause changes in the generated code, after you hit save and compile. uFrame will take care about designer files, but sometimes you will have to fix you code
-  * **Open**
-
-    Open nodes source code in external editor. You choose to open non-editable designer files or editable _ViewModel_ and _Controller_ files.
-  * **Hide**
+* **Hide**
 
     Allows to hide nodes that you don’t want to be on the diagram. You can restore node by clicking on the canvas and selecting node from the _Show Item_ -> _<Graph Name>_ menu. It is important to note, that Hide is not the same as Remove, as Node still present in the system and you can show it in any graph, which supports corresponding node type.   
-* Element’s Property/Collection/Command
-  * **Delete**
-  * **Move Up**
-  * **Move Down**
-* Element’s Link head
-  * **Disconnect**
-* Canvas
-  * **Add new node**
-  * **Show Item**
 
 ## Code
 
@@ -132,18 +90,6 @@ Each file inherits from a base class (_{ElementName}ViewModeBase_ and _{ElementN
 [Add example code]
 
 # Advanced
-
-## Properties
-
-(use cases, ..)
-
-## Collections
-
-(use cases, ..)
-
-## Commands
-
-(use cases, ..)
 
 ## Inheritance
 
