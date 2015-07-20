@@ -4,7 +4,7 @@
 
 ### What an element is?
 
-Elements are basic building blocks for the game. They represent the [ViewModel](ViewModel) in the [MVVM pattern](MVVM pattern). In the game world it can be a player, weapon, menu screen or any other game entity. Element holds only the data associated with the game’s entity. For example, Player element could contain information about player’s properties like health, running speed, obtained weapons or actions; Shoot, TakeDamage or Die.
+Elements represent the [ViewModel](ViewModel) in the [MVVM pattern](MVVMPattern). In the game world it can be a player, weapon, menu screen or any other game entity. Elements hold only the data associated with the game’s entity. For example, Player element could contain information about player properties like health, running speed, obtained weapons or actions; Shoot, TakeDamage or Die.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_90.png)
 
@@ -14,45 +14,49 @@ Technically, an Element is a node defined in the graph that contains information
 
 Elements in itself doesn’t contain any logic. They are also completely game engine independent meaning that they have no knowledge of Unity related elements like game objects or components.
 
-Each element can be represented in the game world through a [View](Views). View is a MonoBehaviour that will take the data from the element and represent it in the game. For example, it’ll play the die animation when the player’s health reaches zero.
+Each element can be represented in the game world through a [View](Views). View is a MonoBehaviour that will take the data from an element and represent it in the game. For example, it’ll play the die animation when the player’s health reaches zero.
 
 ### What is it for?
 
 You can use it to model the game world entities with their attributes and actions even before making any Unity related stuff. They’ll be later represented visually in the game.
 
-### Element Attributes
+## Element Attributes
 
 #### Properties
 
-Properties are like a C# class properties but more powerfull. When changed, they can invoke [State Machine](Reactive State Machines) transitions and [Computed Properties](Computed Properties). (Read more in the [Code section](#code)).
+Properties are like C# class properties but more powerfull. When changed, they can invoke [State Machine](ReactiveStateMachines) transitions, [Computed Properties](ComputedProperties) and any other method that is subscribed to them (read more in the [Code section](#code)).
 
 You can select the property type from a list:
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_93.png)
 
-or you can drag another element, [Type Reference](Type References), [Enum](Enums) or [StateMachine](StateMachine) to use its type:
+or you can drag another element, [Type Reference](TypeReferences), [Enum](Enums) or [StateMachine](StateMachine) to use its type:
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_94.png)
 
-Linking a property to a view can make it a [Scene Property](Scene Properties).
+Linking a property to a view can make it a [Scene Property](SceneProperties).
 
 #### Collections
 
-Collections can store multiple elements of the same type like multiple menu screens that can be displayed/hidden on demand.
+Collections can store multiple elements of the same type. For example, you can store references to multiple menu screens that can be displayed/hidden on demand.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/Screenshot_95.png)
 
 You can subscribe to changes in the collections and execute custom actions when an element is added/removed from the list.
 
+[subscription example]
+
 #### Commands
 
-Commands allow to change data inside an element. If player gets damage, the TakeDamage command can be executed to descrease the player’s health. Usually, the ViewModel data should not be changed directly but only through the use of the defined commands. There are however use cases where VMs data can be changed directly from the View (through bindings) or by [Services](Services).
+Commands allow to change the state of the ViewModel that the Element represents. If player gets damage, the TakeDamage command can be executed to descrease the player’s health. Usually, the ViewModel data should not be changed directly but only through the use of the defined commands. There are however use cases where VMs data can be changed directly from the View with [Scene Properties](SceneProperties) or [Services](Services).
 
 [link to an example]
 
-The actual implementation of the command is not stored inside the ViewModel but inside its [controller](Controllers). When a ViewModel’s command gets called, it executes the command’s implementation defined in the controller. The controller then changes the ViewModel data what next triggers [bindings](Bindings) defined in the View.
+The actual implementation of the command is not stored inside the ViewModel but inside its [Controller](Controllers). When a ViewModel’s command gets called, it executes the command’s implementation defined in the controller. The controller then changes the ViewModel data what next triggers [bindings](Bindings) defined in the View.
 
 ![](https://dl.dropboxusercontent.com/u/75445779/uFrame_wiki/uFrame_MVVM_flow.png)
+
+Read more about it in the [Advanced section](#Advanced).
 
 ### Nodes you can you link to the Element
 
