@@ -1,6 +1,6 @@
 #1.5 to 1.6 Upgrade
 
-##TODO: someone at uFrame please insert steps for how to get 1.6, import it and then what to do with your existing 1.5 install (mine is under uFrameComplete, do I delete that folder), what do you do with your project's uFrame generated and custom code in the partial classes (I saw somewhere that you need to back them up outside your project and make sure that 1.6 can compile and then bring them back in and continue with the instructions below
+##TODO: someone at uFrame please insert steps for how to get 1.6, import it and then what to do with your existing 1.5 install (mine is under uFrameComplete, do I delete that folder?), what do you do with your project's uFrame generated and custom code in the partial classes (I saw somewhere that you need to back them up outside your project and make sure that 1.6 can compile and then bring them back in and continue with the instructions below
 
 ##Step 1:
 Create a new uFrameProject, in the same folder as your old project file, right-click on the folder and select uFrame->New Project.
